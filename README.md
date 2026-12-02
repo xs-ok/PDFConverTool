@@ -6,10 +6,10 @@
 
 ## 下载
 
-| 用途 | 地址 |
-|---|---|
-| 主要分发（GitHub） | <https://github.com/xs-ok/PDFConverTool/releases> |
-| 国内加速（CNB） | <https://cnb.cool/xsok/PDFConverTool/-/releases> |
+| 用途 | 地址 | 说明 |
+|---|---|---|
+| 主要分发（GitHub） | <https://github.com/xs-ok/PDFConverTool/releases> | 保留历史版本 |
+| 国内加速（CNB） | <https://cnb.cool/xsok/PDFConverTool/-/releases> | 仅保留最新版本，若需下载历史版本，请到GitHub仓库下载 |
 
 每期提供两个包，功能完全一致：
 
