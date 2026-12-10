@@ -10,6 +10,7 @@
 |---|---|---|
 | 主要分发（GitHub） | <https://github.com/xs-ok/PDFConverTool/releases> | 保留历史版本 |
 | 国内加速（CNB） | <https://cnb.cool/xsok/PDFConverTool/-/releases> | 仅保留最新版本，若需下载历史版本，请到GitHub仓库下载 |
+| win7特别版 | https://cnb.cool/xsok/PDFConverTool/-/releases/download/v20261208/PDFConverTool-Win7-portable.7z<br /><br />https://github.com/xs-ok/PDFConverTool/releases/download/v20261208/PDFConverTool-Win7-portable.7z | 以20261208_Preview为基础，开发了一版win7（ 仅适用于SP1 64 位）版本，此版不再更新 |
 
 每期提供两个包，功能完全一致：
 
